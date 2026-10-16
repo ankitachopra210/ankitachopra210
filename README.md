@@ -3,7 +3,7 @@
 
 Email Me 👉 ✉️ **ankitachopra200@gmail.com** For Collaboration/Project or Anything Else. 😊😊
 # 💫 About Me:
-☕ Fueled by coffee and curiosity.<br><br>🔭 Currently building a Movie Discovery App with my own **Node.js + Express backend**<br><br>🌱 Learning backend architecture, databases, authentication, and writing cleaner code every day<br><br>🚀 Exploring how real-world applications scale and communicate through APIs<br><br>🤝 Open to collaborating on beginner-friendly open-source and web development projects<br><br>💬 Happy to talk about JavaScript, Node.js, Express, React, SQL, Git, and DSA<br><br>🎯 2026 Goal: Build projects that solve real problems and land an SDE internship<br><br>⚡ Fun fact: If I use a tutorial, I eventually rebuild the project from scratch to truly understand it.
+☕ Fueled by coffee and curiosity.<br><br>🔭 
 
 
 ## 🌐 Socials:
